@@ -226,6 +226,8 @@ header.nav{
 .nav-links a{font-size:.86rem;font-weight:500;color:var(--ink-2);position:relative;padding:4px 0}
 .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--gold);transition:width .25s}
 .nav-links a:hover::after,.nav-links a:focus::after{width:100%}
+.nav-links a.nav-cta{padding:9px 18px;white-space:nowrap}
+.nav-links a.nav-cta::after{display:none}
 .nav-cta{
   font-size:.82rem;font-weight:600;padding:9px 18px;border-radius:100px;
   background:var(--moss);color:var(--paper)!important;border:1px solid var(--moss);
@@ -444,7 +446,7 @@ footer.ft{background:var(--ink);color:rgba(243,240,231,.7);padding:64px 0 28px}
   .nav-links{position:fixed;inset:70px 0 auto 0;background:var(--paper);flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px 24px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .3s;box-shadow:var(--shadow)}
   .nav-links.open{transform:none}
   .nav-links a{width:100%;padding:13px 0;border-bottom:1px solid var(--line-soft)}
-  .nav-links .nav-cta{margin-top:12px}
+  .nav-links a.nav-cta{margin-top:12px;padding:13px 18px;text-align:center}
   .hamb{display:flex}
   .metric-grid,.types-grid,.ft-grid,.field-row,.calc-out,.region-stats{grid-template-columns:1fr}
   section{padding:60px 0}
