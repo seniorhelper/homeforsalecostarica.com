@@ -364,8 +364,8 @@ section{padding:84px 0}
 .calc-out .o.full{grid-column:1/-1;background:var(--moss)}
 .calc-out .o .ov{font-family:'Inter',system-ui,sans-serif;font-size:1.8rem;color:var(--gold)}
 .calc-out .o.full .ov{color:var(--paper)}
-.calc-out .o .ol{font-size:.72rem;color:rgba(243,240,231,.7);letter-spacing:.04em;margin-top:4px}
-.calc-note{font-size:.74rem;color:rgba(16,18,15,.55);margin-top:16px;font-family:'Space Mono',monospace}
+.calc-out .o .ol{font-size:.72rem;color:rgba(243,240,231,.82);letter-spacing:.04em;margin-top:4px}
+.calc-note{font-size:.74rem;color:rgba(16,18,15,.68);margin-top:16px;font-family:'Space Mono',monospace}
 
 /* ======================= PROSE ======================= */
 .prose{max-width:74ch;margin:0 auto}
@@ -471,6 +471,13 @@ section.hero{padding-top:44px!important}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
 </style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<meta property="og:image" content="https://homeforsalecostarica.com/og-card.jpg">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -598,20 +605,20 @@ section.hero{padding-top:44px!important}
 
     <div class="map-layout">
       <div class="map-stage reveal">
-        <svg id="cr-map" viewBox="0 0 520 480" role="img" aria-label="Interactive map of Costa Rica investment regions">
+        <svg id="cr-map" viewBox="0 0 520 480" role="group" aria-label="Interactive map of Costa Rica investment regions">
           <!-- Stylized country silhouette split into clickable regions. Coordinates are schematic, not survey-grade. -->
           <!-- Guanacaste / North Pacific -->
-          <path class="cr-region" data-region="guanacaste" d="M70,70 L150,55 L185,95 L165,150 L120,165 L80,135 Z"></path>
+          <path class="cr-region" data-region="guanacaste" aria-label="Guanacaste" d="M70,70 L150,55 L185,95 L165,150 L120,165 L80,135 Z"></path>
           <!-- Nicoya Peninsula -->
-          <path class="cr-region" data-region="nicoya" d="M80,135 L120,165 L150,210 L120,255 L70,235 L55,185 L70,150 Z"></path>
+          <path class="cr-region" data-region="nicoya" aria-label="Nicoya Peninsula" d="M80,135 L120,165 L150,210 L120,255 L70,235 L55,185 L70,150 Z"></path>
           <!-- Central Valley -->
-          <path class="cr-region" data-region="central" d="M185,95 L260,90 L290,140 L250,185 L185,175 L165,150 Z"></path>
+          <path class="cr-region" data-region="central" aria-label="Central Valley" d="M185,95 L260,90 L290,140 L250,185 L185,175 L165,150 Z"></path>
           <!-- Central Pacific -->
-          <path class="cr-region" data-region="centralpacific" d="M150,210 L185,175 L250,185 L255,235 L210,275 L155,255 Z"></path>
+          <path class="cr-region" data-region="centralpacific" aria-label="Central Pacific" d="M150,210 L185,175 L250,185 L255,235 L210,275 L155,255 Z"></path>
           <!-- South Pacific -->
-          <path class="cr-region" data-region="south" d="M210,275 L255,235 L320,250 L360,310 L320,360 L250,335 L200,300 Z"></path>
+          <path class="cr-region" data-region="south" aria-label="South Pacific" d="M210,275 L255,235 L320,250 L360,310 L320,360 L250,335 L200,300 Z"></path>
           <!-- Caribbean -->
-          <path class="cr-region" data-region="caribbean" d="M290,140 L380,120 L430,165 L420,235 L360,250 L320,205 L290,140 Z"></path>
+          <path class="cr-region" data-region="caribbean" aria-label="Caribbean Coast" d="M290,140 L380,120 L430,165 L420,235 L360,250 L320,205 L290,140 Z"></path>
 
           <!-- city dots -->
           <circle class="cr-dot" cx="130" cy="105" r="4"></circle><text class="cr-label" x="138" y="108">Tamarindo</text>
@@ -836,7 +843,7 @@ section.hero{padding-top:44px!important}
 <!-- ======================= CTA BAND ======================= -->
 <section class="ctaband">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--gold)" data-en="Your Move" data-es="Tu Jugada">Your Move</span>
+    <span class="eyebrow" style="color:#f3c465" data-en="Your Move" data-es="Tu Jugada">Your Move</span>
     <h2 data-en="Comparing two areas? Ask us" data-es="¿Comparas dos zonas? Pregúntanos">Comparing two areas? Ask us</h2>
     <p data-en="Tell us the area, the budget and what the home is for. We will reply with what we know and what we would check." data-es="Cuéntanos la zona, el presupuesto y para qué es la casa. Te respondemos con lo que sabemos y lo que revisaríamos.">Tell us the area, the budget and what the home is for. We will reply with what we know and what we would check.</p>
     <a class="btn btn-gold" href="#lead" data-en="Ask about an area →" data-es="Consultar sobre una zona →">Ask about an area →</a>
@@ -857,7 +864,7 @@ section.hero{padding-top:44px!important}
       <input type="hidden" name="_subject" value="New lead — homeforsalecostarica.com">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
-      <!-- honeypot -->
+      
       <div class="hp-field" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <div class="field">
         <label data-en="Name" data-es="Nombre">Name</label>
@@ -888,7 +895,7 @@ section.hero{padding-top:44px!important}
         <textarea aria-label="Anything else?" name="message" placeholder="Tell us what you're looking for..."></textarea>
       </div>
       <button type="submit" class="btn" data-en="Send my request" data-es="Enviar mi solicitud">Send my request →</button>
-    <p class="fs-status" role="status" aria-live="polite" style="margin:.6em 0 0;font-weight:600"></p></form>
+    <p class="fs-status" role="status" aria-live="polite" style="margin:.6em 0 0;font-weight:600"></p><p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
   </div>
 </section>
 </main>
@@ -933,6 +940,7 @@ section.hero{padding-top:44px!important}
       <span>Powered by <a href="https://eyetoad.com" rel="nofollow noopener">Eye To Ad Media</a> 2026</span>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script>
 (function(){
@@ -1057,7 +1065,7 @@ if(saved!=='en')setLang(saved);
 })();
 </script>
 <script>
-/* lead form + email: FormSubmit AJAX, address assembled at runtime */
+/* lead form + email: sends to our own lead server */
 (function(){
 var ES={wait:'Dale un momento al formulario y vuelve a enviarlo.',req:'Completa los campos obligatorios.',go:'Enviando…',ok:'Enviado. Te responderemos en breve.',err:'No se pudo enviar. Llama al 1-800-481-8638.'},EN={wait:'Give the form a moment, then send again.',req:'Please fill in the required fields.',go:'Sending…',ok:"Sent. We'll get back to you shortly.",err:'That did not go through. Please call 1-800-481-8638.'};
 function M(k){return ((document.documentElement.lang||'').indexOf('es')===0?ES:EN)[k];}
@@ -1072,7 +1080,7 @@ var hp=f.querySelector('[name="_honey"]');if(hp&&hp.value)return;
 if(Date.now()-t0<3500){say(M('wait'));return;}
 var rq=f.querySelectorAll('[required]');for(var n=0;n<rq.length;n++){var r=rq[n];if((r.type==='checkbox'&&!r.checked)||!String(r.value||'').trim()){say(M('req'));r.focus();return;}}
 var b=f.querySelector('[type="submit"]');if(b)b.disabled=true;say(M('go'));
-fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
 .then(function(r){if(!r.ok)throw 0;return r.json();})
 .then(function(d){if(d&&String(d.success)==='false')throw 0;say(M('ok'));f.reset();})
 .catch(function(){say(M('err'));})
